@@ -6,7 +6,7 @@
 
     <groupId>org.denis.timer</groupId>
     <artifactId>timerplugin</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>26.12.30.153</version>
     <packaging>jar</packaging>
 
     <name>timerplugin</name>
