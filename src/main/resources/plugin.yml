@@ -1,7 +1,9 @@
 name: timerplugin
-version: '1.0-SNAPSHOT'
-main: org.denis.timerplugin.Timerplugin
-api-version: '1.21'
+version: '26.12.30.153'
+main: org.dli.timerplugin.Timerplugin
+api-version: '26.3'
+softdepend:
+  0: dashboard_plugin
 commands:
   starttimer:
     description: Start the timer

@@ -1,4 +1,4 @@
-package org.denis.timerplugin;
+package org.dli.timerplugin;
 
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
@@ -13,7 +13,7 @@ import org.bukkit.plugin.ServicePriority;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.scheduler.BukkitRunnable;
 import org.jetbrains.annotations.NotNull;
-import org.denis.plugin.Dashboard;
+import org.dli.plugin.Dashboard;
 
 public final class Timerplugin extends JavaPlugin implements CommandExecutor {
 
@@ -120,7 +120,7 @@ public final class Timerplugin extends JavaPlugin implements CommandExecutor {
         private final Timerplugin plugin;
         public TimerChallenge(Timerplugin plugin) { this.plugin = plugin; }
 
-        @Override public String getName() { return "Timer Challenge"; }
+        @Override public String getName() { return "Timer"; }
         @Override public Material getIcon() { return Material.CLOCK; }
         @Override public void start() { plugin.running = true; plugin.startTimer(); }
         @Override public void stop() { plugin.running = false; }
