@@ -23,7 +23,7 @@ A lightweight and persistent **Minecraft Timer Plugin** designed for Paper/Spigo
 | **`/stoptimer`** | Pauses the current timer. |
 | **`/resettimer`** | Stops the timer and resets the value to `0`. |
 
-You need OP-Permissions to use the Timer
+You need OP permissions to use the Timer
 
 ---
 
@@ -38,7 +38,7 @@ You need OP-Permissions to use the Timer
 
 ## ⚙️ Configuration
 
-A `config.yml` file is automatically created in `/plugins/timerplugin/` after the first run. This file handles the persistence:
+A `config.yml` file is automatically created in `/plugins/timerplugin/` after the first run. This file handles persistence:
 
 ```yaml
 # The current time value in seconds
@@ -52,10 +52,11 @@ running: false
 
 ## 💻 Technical Details
 
-* **API**: Paper-API 1.21.1
-* **Language**: Java 21
+* **API**: Paper-API 26.3
+* **Language**: Java 25
 * **Build Tool**: Maven
 * **Style**: Adventure API (Component-based)
 
 ---
 
+* inspired by BastiGHG´s challenges 
